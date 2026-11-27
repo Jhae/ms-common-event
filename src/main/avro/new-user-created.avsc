@@ -1,0 +1,9 @@
+{
+  "namespace": "com.ms.users.events",
+  "type": "record",
+  "name": "CreatedNewUserEvent",
+  "fields": [
+    {"name": "id", "type": "long"},
+    {"name": "mail", "type": "string"}
+  ]
+}
